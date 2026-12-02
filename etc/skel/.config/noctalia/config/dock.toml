@@ -1,0 +1,25 @@
+[dock]
+enabled = true
+
+active_monitor_only = true
+auto_hide = false
+smart_auto_hide = true
+colorize_icons = false
+concave_edge_corners = true
+cross_axis_padding = 8
+icon_saturation = 1.0
+icon_shadow = true
+icon_size = 36
+item_spacing = 6
+launcher_icon = "grid-dots"
+launcher_position = "end"
+layer = "top"
+magnification = true
+main_axis_padding = 16
+position = "bottom"
+radius = 16
+reserve_space = false
+shadow = true
+show_dots = true
+show_instance_count = true
+show_running = true

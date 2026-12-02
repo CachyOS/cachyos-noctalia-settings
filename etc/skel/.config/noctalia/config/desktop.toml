@@ -1,0 +1,7 @@
+[desktop_widgets]
+enabled = true
+
+[desktop_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true

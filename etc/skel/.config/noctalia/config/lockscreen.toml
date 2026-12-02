@@ -1,0 +1,11 @@
+[lockscreen]
+enabled = true
+allow_empty_password = false
+fingerprint = true
+lock_before_suspend = true
+tint_color = "surface"
+transition = ["zoom"]
+transition_duration = 1500.0
+
+[lockscreen_widgets]
+enabled = true

@@ -1,55 +1,84 @@
 # Almost all widgets could be customized in Noctalia
 # I strongly advice to follow https://docs.noctalia.dev/noctalia/bar/widgets/ before changing anything here
 
+[widget.active_window]
+icon_size = 16.0
+max_length = 260.0
+min_length = 80.0
+title_scroll = "none"
+type = "active_window"
+
 [widget.clock]
+anchor = true
 color = "secondary"
-format = "{:%H:%M}"
+format = "{:%H:%M:%S}"
+type = "clock"
+vertical_format = "%H %M %S"
+
+[widget.control-center]
+glyph = "zoom"
+type = "control-center"
+
+[widget.date]
+format = "{:%a %d %b}"
+type = "clock"
+
+[widget.input_volume]
+device = "input"
+type = "volume"
+
+[widget.keyboard_layout]
+hide_when_single_layout = false
+type = "keyboard_layout"
 
 [widget.launcher]
 color = "secondary"
+type = "launcher"
 
 [widget.media]
+art_size = 16.0
+hide_when_idle = true
 hide_when_no_media = true
+max_length = 220.0
+min_length = 80.0
+rotate_album_art = true
 title_scroll = "on_hover"
-
-[widget.network]
-color = "secondary"
+type = "media"
 
 [widget.notifications]
 color = "secondary"
+type = "notifications"
 
-[widget.session]
-color = "error"
+[widget.output_volume]
+device = "output"
+type = "volume"
+
+[widget.spacer]
+interactive = false
+type = "spacer"
 
 [widget.spacer_1]
 type = "spacer"
 
-[widget.temp]
-show_value = false
-
-[widget.sysmon_2]
-glyph = "gpu-usage"
-show_value = false
-stat = "gpu_temp"
-type = "sysmon"
-
-[widget.sysmon_3]
-glyph = "cpu-2"
-stat = "ram_used"
-type = "sysmon"
-
 [widget.tray]
 capsule = true
 capsule_fill = "on_secondary"
+drawer = true
+glyph = "arrow-badge-right-filled"
+peek = true
+type = "tray"
 
 [widget.volume]
 color = "secondary"
+type = "volume"
 
 [widget.workspaces]
 active_pill_size = 2.5
 anchor = true
 capsule = true
 capsule_fill = "on_primary"
+hide_when_empty = true
 inactive_pill_size = 1.0
-pill_scale = 0.80
+pill_scale = 0.80000000000000004
 show_labels = false
+type = "workspaces"
