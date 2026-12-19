@@ -1,4 +1,4 @@
-# Swash, session actions and the polkit agent come from ../shell.toml.
+# Screenshot settings, session actions and the polkit agent come from ../shell.toml.
 [include]
 files = ["bar.toml", "widget.toml", "theme.toml", "wallpaper.toml"]
 

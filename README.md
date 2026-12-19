@@ -1,14 +1,14 @@
 # cachyos-noctalia-settings
 
 CachyOS defaults for Noctalia Shell and Noctalia Greeter. Install `noctalia`,
-`noctalia-greeter`, `swash` and `cachyos-wallpapers` alongside the desktop preset.
+`noctalia-greeter` and `cachyos-wallpapers` alongside the desktop preset.
 
 ## Shell profiles
 
 [config.toml](etc/skel/.config/noctalia/config.toml) loads the shared
 [shell settings](etc/skel/.config/noctalia/config/shell.toml) for the polkit
-agent, session menu and Swash screenshot editor. It then selects a profile
-using the session environment supplied by the compositor.
+agent, session menu and screenshots. It then selects a profile using the
+session environment supplied by the compositor.
 
 | CACHYOS_NOCTALIA_PROFILE | Profile | Appearance |
 | --- | --- | --- |
@@ -27,6 +27,12 @@ From this checkout, validate both presets with Noctalia 5.8 or later.
 env -u CACHYOS_NOCTALIA_PROFILE noctalia config validate etc/skel/.config/noctalia
 CACHYOS_NOCTALIA_PROFILE=umbriel noctalia config validate etc/skel/.config/noctalia
 ```
+
+## Screenshots
+
+Both profiles open screenshots in Noctalia’s built-in editor. **Done** copies
+the result to the clipboard. **Save** also writes a file to your Pictures
+folder. Use the image action in clipboard history to reopen the editor.
 
 ## Greeter
 
