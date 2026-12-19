@@ -1,0 +1,53 @@
+# Keep the three groups legible over light and dark wallpapers.
+[bar.default]
+position = "top"
+thickness = 46
+margin_edge = 8
+margin_ends = 12
+padding = 0
+background_opacity = 0.0
+compositor_blur = false
+shadow = false
+capsule_thickness = 0.88
+scale = 1.15
+start = ["group:desktop", "active_window"]
+center = ["group:time"]
+end = ["media", "group:status", "session"]
+
+[[bar.default.capsule_group]]
+id = "desktop"
+members = ["launcher", "workspaces", "shortcuts"]
+fill = "surface"
+opacity = 0.94
+padding = 12
+widget_spacing = 10
+
+[[bar.default.capsule_group]]
+id = "time"
+members = ["date", "clock"]
+fill = "surface"
+opacity = 0.94
+padding = 14
+widget_spacing = 10
+
+[[bar.default.capsule_group]]
+id = "status"
+members = ["tray", "keyboard_layout", "notifications", "network", "bluetooth", "volume", "battery", "control-center"]
+fill = "surface"
+opacity = 0.94
+padding = 12
+widget_spacing = 6
+
+[dock]
+enabled = true
+pinned = ["dev.noctalia.luciole", "kitty", "cachyos-pi"]
+smart_auto_hide = true
+reserve_space = false
+magnification = false
+icon_size = 48
+inactive_scale = 1.0
+inactive_opacity = 1.0
+item_spacing = 10
+radius = 20
+margin_edge = 14
+background_opacity = 0.9

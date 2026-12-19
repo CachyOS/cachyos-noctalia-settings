@@ -1,0 +1,42 @@
+# Screenshot settings, session actions and the polkit agent come from ../shell.toml.
+[include]
+files = ["bar.toml", "widget.toml", "theme.toml", "wallpaper.toml"]
+
+[shell.panel]
+open_near_click_control_center = false
+transparency_mode = "soft"
+control_center_placement = "floating"
+control_center_position = "top_right"
+session_placement = "floating"
+session_position = "center"
+wallpaper_placement = "floating"
+
+[shell.launcher]
+app_grid = true
+default_view = "all"
+search_position = "top"
+width = 680
+
+[shell.window_switcher]
+mru = true
+
+[weather]
+enabled = false
+
+[[control_center.shortcuts]]
+type = "wifi"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "caffeine"
+
+[[control_center.shortcuts]]
+type = "dark_mode"
+
+[[control_center.shortcuts]]
+type = "wallpaper"
+
+[[control_center.shortcuts]]
+type = "system"

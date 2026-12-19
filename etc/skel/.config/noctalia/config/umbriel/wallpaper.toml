@@ -1,0 +1,13 @@
+[wallpaper]
+directory = "/usr/share/wallpapers/cachyos-wallpapers"
+transition = ["fade"]
+transition_duration = 550
+
+[wallpaper.default]
+path = "/usr/share/wallpapers/cachyos-wallpapers/Cachy depths 5K.png"
+
+[lockscreen]
+wallpaper = "/usr/share/wallpapers/cachyos-wallpapers/wave2.png"
+blur_intensity = 0.15
+transition = ["fade"]
+transition_duration = 300
