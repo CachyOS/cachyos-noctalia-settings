@@ -1,36 +1,38 @@
 # cachyos-noctalia-settings
 
-This projects contains CachyOS'es settings for Noctalia projects: [**Noctalia Shell**](https://github.com/noctalia-dev/noctalia) and [**Noctalia Greeter**](https://github.com/noctalia-dev/noctalia-greeter).
+CachyOS defaults for Noctalia Shell and Noctalia Greeter. Install `noctalia`,
+`noctalia-greeter`, `swash` and `cachyos-wallpapers` alongside the desktop preset.
 
-Thank you for choosing CachyOS!
+## Shell profiles
 
-Dependencies:
+[config.toml](etc/skel/.config/noctalia/config.toml) loads the shared
+[shell settings](etc/skel/.config/noctalia/config/shell.toml) for the polkit
+agent, session menu and Swash screenshot editor. It then selects a profile
+using the session environment supplied by the compositor.
 
-```Sh
-noctalia noctalia-greeter swash
+| CACHYOS_NOCTALIA_PROFILE | Profile | Appearance |
+| --- | --- | --- |
+| Unset | [Default](etc/skel/.config/noctalia/config/desktop.toml) | Right bar and [Apathy](etc/skel/.config/noctalia/palettes/apathy.json) |
+| `umbriel` | [Umbriel](etc/skel/.config/noctalia/config/umbriel/desktop.toml) | Floating top bar, smart dock and wallpaper colors |
+
+[btop](etc/skel/.config/btop/btop.conf) uses the generated Noctalia theme from its first launch.
+
+Each profile includes its own bar, widgets, wallpaper and theme. Umbriel
+sets the variable for its session. Leave it unset globally. Existing
+`~/.local/state/noctalia/settings.toml` values take precedence over both.
+
+From this checkout, validate both presets with Noctalia 5.8 or later.
+
+```sh
+env -u CACHYOS_NOCTALIA_PROFILE noctalia config validate etc/skel/.config/noctalia
+CACHYOS_NOCTALIA_PROFILE=umbriel noctalia config validate etc/skel/.config/noctalia
 ```
 
-# Project tree
+## Greeter
 
-There are 3 major directories:
-
-## [etc/skel/.config/noctalia/](./etc/skel/.config/noctalia)
-
-Contains `config.toml` and `config/` for configuration `noctalia` itself, `palettes/` for `Apathy` theme.
-
-| config | purpose |
-| ------ | ------- |
-| [`bar.toml`](./etc/skel/.config/noctalia/config/bar.toml) | bar settings; bar itself a widget, follows defaults |
-| [`misc.toml`](./etc/skel/.config/noctalia/config/misc.toml) | "misc" or non-essential settings; like scaling |
-| [`shell.toml`](./etc/skel/.config/noctalia/config/shell.toml) | Noctalia settings itself; like how it behaves after screenshot |
-| [`wallpaper.toml`](./etc/skel/.config/noctalia/config/wallpaper.toml) | wallpaper service settings; directory, default file, transition |
-| [`theme.toml`](./etc/skel/.config/noctalia/config/theme.toml) | theming; [`Apathy`](./etc/skel/.config/noctalia/palettes/apathy.json/) is applied there |
-| [`widget.toml`](./etc/skel/.config/noctalia/config/widget.toml) | widgets; how they look and behave, react on mouse clicks or scroll |
-
-## [usr/share/noctalia-greeter/](./usr/share/noctalia-greeter/)
-
-Contains session configuration file.
-
-## [var/lib/noctalia-greeter/](./var/lib/noctalia-greeter/)
-
-Contains greeter configuration file.
+[config.toml](usr/share/noctalia-greeter/config.toml) starts the greeter via
+greetd. The [generic appearance](var/lib/noctalia-greeter/greeter.toml) is
+the default. For the Umbriel edition, install the
+[Umbriel preset](usr/share/noctalia-greeter/umbriel.toml) as
+`/var/lib/noctalia-greeter/greeter.toml` instead. It selects Umbriel and
+uses a fixed palette so the login screen is independent of user settings.

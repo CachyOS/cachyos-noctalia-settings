@@ -1,0 +1,10 @@
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+[theme.templates]
+builtin_ids = [
+    "umbriel", "luciole", "kitty", "alacritty", "btop",
+    "gtk3", "gtk4", "qt", "kcolorscheme",
+]

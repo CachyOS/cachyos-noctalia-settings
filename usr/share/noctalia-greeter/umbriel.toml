@@ -1,0 +1,44 @@
+# The Name field in /usr/share/wayland-sessions/umbriel.desktop.
+[session]
+default = "Umbriel"
+
+[cursor]
+theme = "Bibata-Modern-Ice"
+size = 24
+
+[clock]
+position = "top-left"
+date_format = "%A, %d %B"
+time_font_size = 54
+date_font_size = 16
+
+[appearance]
+scheme = "Synced"
+theme_mode = "dark"
+
+# Keep the middle clear for the account and password prompt.
+[appearance.wallpaper]
+path = "/usr/share/wallpapers/cachyos-wallpapers/wave2.png"
+fill_mode = "crop"
+tint = 0.3
+blur = 0.15
+
+# Match the desktop before any user has logged in.
+# noctalia theme --scheme m3-content --dark "/usr/share/wallpapers/cachyos-wallpapers/Cachy depths 5K.png"
+[appearance.palette]
+primary = "#4fd9e5"
+on_primary = "#00363b"
+secondary = "#a1cfd3"
+on_secondary = "#00363b"
+tertiary = "#e3b5ff"
+on_tertiary = "#481867"
+error = "#ffb4ab"
+on_error = "#690005"
+surface = "#0e1415"
+on_surface = "#dee4e4"
+surface_variant = "#3c494a"
+on_surface_variant = "#bbc9ca"
+outline = "#869395"
+shadow = "#000000"
+hover = "#c28ee3"
+on_hover = "#512270"

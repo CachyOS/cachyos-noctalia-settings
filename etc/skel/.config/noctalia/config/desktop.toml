@@ -1,0 +1,8 @@
+[include]
+files = [
+    "bar.toml",
+    "misc.toml",
+    "theme.toml",
+    "widget.toml",
+    "wallpaper.toml",
+]

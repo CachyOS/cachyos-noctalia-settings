@@ -1,9 +1,6 @@
+# An unset profile resolves to config/desktop.toml (the Apathy preset).
 [include]
 files = [
-  "config/bar.toml",
-  "config/misc.toml",
-  "config/shell.toml",
-  "config/theme.toml",
-  "config/widget.toml",
-  "config/wallpaper.toml",
+    "config/shell.toml",
+    "config/$CACHYOS_NOCTALIA_PROFILE/desktop.toml",
 ]
